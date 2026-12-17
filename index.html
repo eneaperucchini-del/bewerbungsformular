@@ -18,10 +18,9 @@
             <div class="row justify-content-center">
                 <div class="col-lg-9 col-xl-8">
 
-                    <div class="text-center mb-5 form-intro">
-                        <span class="badge rounded-pill intro-badge mb-3">Praktikumsbewerbung</span>
-                        <h1 class="display-5 fw-semibold mb-2">Bewirb dich jetzt</h1>
-                        <p class="text-muted mb-0">Fülle das Formular aus und wir melden uns innerhalb von 3 Werktagen bei dir.</p>
+                    <div class="form-intro mb-4">
+                        <h1 class="h2 mb-2">Bewerbung Praktikum</h1>
+                        <p class="text-muted mb-0 small">Felder mit * sind Pflichtfelder.</p>
                     </div>
 
                     <form class="needs-validation card-form"
@@ -32,17 +31,11 @@
                           enctype="multipart/form-data">
 
                         <section class="form-section">
-                            <div class="section-header">
-                                <span class="section-number">01</span>
-                                <div>
-                                    <h2 class="h4 mb-1">Persönliche Angaben</h2>
-                                    <p class="text-muted small mb-0">Wer bist du?</p>
-                                </div>
-                            </div>
+                            <h2 class="section-title">Persönliche Angaben</h2>
 
-                            <div class="row g-4">
+                            <div class="row g-3">
                                 <div class="col-12">
-                                    <label class="form-label">Geschlecht</label>
+                                    <label class="form-label">Geschlecht *</label>
                                     <div class="d-flex flex-wrap gap-2 gender-group">
                                         <input type="radio" class="btn-check" name="geschlecht" id="geschlechtW" value="weiblich" required>
                                         <label class="btn btn-outline-choice" for="geschlechtW">Weiblich</label>
@@ -61,67 +54,61 @@
                                 </div>
 
                                 <div class="col-md-6">
-                                    <label for="vorname" class="form-label">Vorname</label>
-                                    <input type="text" class="form-control" id="vorname" name="vorname" placeholder="Enea" autocomplete="given-name" required minlength="2" maxlength="50">
-                                    <div class="invalid-feedback">Bitte gib deinen Vornamen ein (mindestens 2 Zeichen).</div>
+                                    <label for="vorname" class="form-label">Vorname *</label>
+                                    <input type="text" class="form-control" id="vorname" name="vorname" autocomplete="given-name" required minlength="2" maxlength="50">
+                                    <div class="invalid-feedback">Mindestens 2 Zeichen.</div>
                                 </div>
 
                                 <div class="col-md-6">
-                                    <label for="name" class="form-label">Name</label>
-                                    <input type="text" class="form-control" id="name" name="name" placeholder="Perucchini" autocomplete="family-name" required minlength="2" maxlength="50">
-                                    <div class="invalid-feedback">Bitte gib deinen Nachnamen ein.</div>
+                                    <label for="name" class="form-label">Name *</label>
+                                    <input type="text" class="form-control" id="name" name="name" autocomplete="family-name" required minlength="2" maxlength="50">
+                                    <div class="invalid-feedback">Name fehlt.</div>
                                 </div>
 
                                 <div class="col-md-6">
-                                    <label for="geburtsdatum" class="form-label">Geburtsdatum</label>
+                                    <label for="geburtsdatum" class="form-label">Geburtsdatum *</label>
                                     <input type="date" class="form-control" id="geburtsdatum" name="geburtsdatum" required min="1950-01-01" max="2012-12-31">
-                                    <div class="invalid-feedback">Bitte gib ein gültiges Geburtsdatum ein.</div>
+                                    <div class="invalid-feedback">Ungültiges Datum.</div>
                                 </div>
                             </div>
                         </section>
 
                         <section class="form-section">
-                            <div class="section-header">
-                                <span class="section-number">02</span>
-                                <div>
-                                    <h2 class="h4 mb-1">Kontakt und Adresse</h2>
-                                    <p class="text-muted small mb-0">Wie können wir dich erreichen?</p>
-                                </div>
-                            </div>
+                            <h2 class="section-title">Kontakt und Adresse</h2>
 
-                            <div class="row g-4">
+                            <div class="row g-3">
                                 <div class="col-md-8">
-                                    <label for="strasse" class="form-label">Strasse und Nr.</label>
-                                    <input type="text" class="form-control" id="strasse" name="strasse" placeholder="Bahnhofstrasse 12" autocomplete="street-address" required>
-                                    <div class="invalid-feedback">Bitte gib eine gültige Adresse ein.</div>
+                                    <label for="strasse" class="form-label">Strasse und Nr. *</label>
+                                    <input type="text" class="form-control" id="strasse" name="strasse" autocomplete="street-address" required>
+                                    <div class="invalid-feedback">Pflichtfeld.</div>
                                 </div>
 
                                 <div class="col-md-4">
-                                    <label for="plz" class="form-label">PLZ</label>
-                                    <input type="text" class="form-control" id="plz" name="plz" placeholder="8123" autocomplete="postal-code" required pattern="[0-9]{4}" inputmode="numeric" maxlength="4">
-                                    <div class="invalid-feedback">Vierstellige PLZ (zum Beispiel 8123).</div>
+                                    <label for="plz" class="form-label">PLZ *</label>
+                                    <input type="text" class="form-control" id="plz" name="plz" autocomplete="postal-code" required pattern="[0-9]{4}" inputmode="numeric" maxlength="4">
+                                    <div class="invalid-feedback">4 Ziffern.</div>
                                 </div>
 
                                 <div class="col-md-8">
-                                    <label for="ort" class="form-label">Ort</label>
-                                    <input type="text" class="form-control" id="ort" name="ort" placeholder="Maur" autocomplete="address-level2" required minlength="2">
-                                    <div class="invalid-feedback">Bitte gib deinen Wohnort ein.</div>
+                                    <label for="ort" class="form-label">Ort *</label>
+                                    <input type="text" class="form-control" id="ort" name="ort" autocomplete="address-level2" required minlength="2">
+                                    <div class="invalid-feedback">Pflichtfeld.</div>
                                 </div>
 
                                 <div class="col-md-6">
-                                    <label for="email" class="form-label">Email</label>
-                                    <input type="email" class="form-control" id="email" name="email" placeholder="name@beispiel.ch" autocomplete="email" required>
-                                    <div class="invalid-feedback">Bitte gib eine gültige Email-Adresse ein.</div>
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                                    <div class="invalid-feedback">Keine gültige Email-Adresse.</div>
                                 </div>
 
                                 <div class="col-md-6">
-                                    <label for="handy" class="form-label">Handy-Nummer</label>
-                                    <input type="tel" class="form-control" id="handy" name="handy" placeholder="+41 79 123 45 67" autocomplete="tel" required pattern="(\+41|0041|0)[\s\-]?[0-9]{2}[\s\-]?[0-9]{3}[\s\-]?[0-9]{2}[\s\-]?[0-9]{2}">
-                                    <div class="invalid-feedback">Gültige Schweizer Nummer, zum Beispiel +41 79 123 45 67.</div>
+                                    <label for="handy" class="form-label">Handy-Nummer *</label>
+                                    <input type="tel" class="form-control" id="handy" name="handy" autocomplete="tel" required pattern="(\+41|0041|0)[\s\-]?[0-9]{2}[\s\-]?[0-9]{3}[\s\-]?[0-9]{2}[\s\-]?[0-9]{2}">
+                                    <div class="invalid-feedback">Format: +41 79 123 45 67</div>
                                 </div>
 
                                 <div class="col-12">
-                                    <label for="kontaktart" class="form-label">Bevorzugte Art der Kontaktaufnahme</label>
+                                    <label for="kontaktart" class="form-label">Bevorzugte Art der Kontaktaufnahme *</label>
                                     <select class="form-select" id="kontaktart" name="kontaktart" required>
                                         <option value="">Bitte wählen</option>
                                         <option value="email">Email</option>
@@ -129,81 +116,54 @@
                                         <option value="sms">SMS</option>
                                         <option value="whatsapp">WhatsApp</option>
                                     </select>
-                                    <div class="invalid-feedback">Bitte wähle eine Kontaktart aus.</div>
+                                    <div class="invalid-feedback">Bitte eine Option wählen.</div>
                                 </div>
                             </div>
                         </section>
 
                         <section class="form-section">
-                            <div class="section-header">
-                                <span class="section-number">03</span>
-                                <div>
-                                    <h2 class="h4 mb-1">Deine Bewerbung</h2>
-                                    <p class="text-muted small mb-0">Zeig uns, wer du bist.</p>
-                                </div>
-                            </div>
+                            <h2 class="section-title">Unterlagen</h2>
 
-                            <div class="row g-4">
+                            <div class="row g-3">
                                 <div class="col-12">
-                                    <label for="motivation" class="form-label">Motivationsschreiben</label>
-                                    <textarea class="form-control" id="motivation" name="motivation" rows="6" placeholder="Erzähl uns, warum du bei uns ein Praktikum machen möchtest." required minlength="100" maxlength="2000"></textarea>
+                                    <label for="motivation" class="form-label">Motivationsschreiben *</label>
+                                    <textarea class="form-control" id="motivation" name="motivation" rows="6" required minlength="100" maxlength="2000"></textarea>
                                     <div class="d-flex justify-content-between mt-1">
-                                        <small class="text-muted">Mindestens 100 Zeichen</small>
+                                        <small class="text-muted">min. 100 Zeichen</small>
                                         <small class="text-muted"><span id="motivationCount">0</span> / 2000</small>
                                     </div>
-                                    <div class="invalid-feedback">Dein Motivationsschreiben sollte mindestens 100 Zeichen umfassen.</div>
+                                    <div class="invalid-feedback">Mindestens 100 Zeichen.</div>
                                 </div>
 
                                 <div class="col-md-6">
-                                    <label for="lebenslauf" class="form-label">Lebenslauf (PDF)</label>
+                                    <label for="lebenslauf" class="form-label">Lebenslauf (PDF) *</label>
                                     <input type="file" class="form-control" id="lebenslauf" name="lebenslauf" accept="application/pdf,.pdf" required>
-                                    <small class="text-muted">Nur PDF, max. 5 MB</small>
-                                    <div class="invalid-feedback">Bitte lade deinen Lebenslauf als PDF hoch.</div>
+                                    <div class="invalid-feedback">PDF fehlt.</div>
                                 </div>
 
                                 <div class="col-md-6">
                                     <label for="portfolio" class="form-label">Link zu Portfolio</label>
-                                    <input type="url" class="form-control" id="portfolio" name="portfolio" placeholder="https://mein-portfolio.ch">
-                                    <small class="text-muted">Optional</small>
-                                    <div class="invalid-feedback">Bitte gib eine gültige URL ein (mit https://).</div>
+                                    <input type="url" class="form-control" id="portfolio" name="portfolio" placeholder="https://">
+                                    <div class="invalid-feedback">Ungültige URL.</div>
                                 </div>
                             </div>
                         </section>
 
                         <section class="form-section">
-                            <div class="section-header">
-                                <span class="section-number">04</span>
-                                <div>
-                                    <h2 class="h4 mb-1">Abschluss</h2>
-                                    <p class="text-muted small mb-0">Nur noch ein Schritt.</p>
-                                </div>
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="datenschutz" name="datenschutz" required>
+                                <label class="form-check-label" for="datenschutz">
+                                    Ich habe die <a href="https://www.google.com/intl/de/policies/privacy/" target="_blank" rel="noopener noreferrer">Datenschutzbestimmungen</a> gelesen und akzeptiere diese. *
+                                </label>
+                                <div class="invalid-feedback">Pflichtfeld.</div>
                             </div>
 
-                            <div class="privacy-box">
-                                <div class="form-check">
-                                    <input class="form-check-input" type="checkbox" id="datenschutz" name="datenschutz" required>
-                                    <label class="form-check-label" for="datenschutz">
-                                        Ich habe die
-                                        <a href="https://www.google.com/intl/de/policies/privacy/" target="_blank" rel="noopener noreferrer" class="privacy-link">Datenschutzbestimmungen <i class="bi bi-box-arrow-up-right"></i></a>
-                                        gelesen und akzeptiere diese.
-                                    </label>
-                                    <div class="invalid-feedback">Du musst die Datenschutzbestimmungen akzeptieren.</div>
-                                </div>
-                            </div>
-
-                            <div class="d-grid d-md-flex justify-content-md-end mt-4">
-                                <button type="submit" class="btn btn-submit">
-                                    <i class="bi bi-envelope-paper"></i>
-                                    <span>Bewerbung absenden</span>
-                                </button>
-                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-envelope"></i> Bewerbung absenden
+                            </button>
                         </section>
 
                     </form>
-
-                    <p class="text-center text-muted small mt-4 mb-0">
-                        Deine Daten werden sicher übermittelt und streng vertraulich behandelt.
-                    </p>
                 </div>
             </div>
         </div>
